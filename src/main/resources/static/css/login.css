@@ -1,0 +1,56 @@
+/* 🔶 General Body Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0e6dc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+/* 🔶 Common Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  padding: 20px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 🔶 Input Fields */
+input {
+  width: 250px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1.5px solid #444;
+  border-radius: 6px;
+}
+
+/* 🔶 Button Styling */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  background-color: #c4a484;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #b28b6b;
+}
+
+/* 🔶 Toggle Button Container */
+#toggleButtons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}

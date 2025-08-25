@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trainer Portal</title>
+  <link rel="stylesheet" href="css/trainer.css">
+</head>
+<body>
+
+<div id="mainui" style="display: block;">
+  <div class="outer">
+    <div class="inner">
+      <h1>Trainer Portal</h1>
+
+      <a href="updatestudent.html"><button>Update Student Details</button></a>
+      <a href="deletestudent.html"><button>Remove Student</button></a>
+      <a href="studentenrolled.html"><button>Students Enrolled</button></a>
+
+      <h3>"The expert in anything was once a beginner."</h3>
+
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Logout function clears session and redirects
+ function logout() {
+  localStorage.removeItem("loggedIn");
+  localStorage.removeItem("role");
+  location.href = "index.html";
+}
+  // Protect route: Only allow TRAINER role
+  window.onload = function () {
+    if (
+      localStorage.getItem("loggedIn") !== "true" || 
+      localStorage.getItem("role") !== "TRAINER"
+    ) {
+      alert("Unauthorized access! Redirecting to login...");
+      location.href = "login.html?role=TRAINER";
+    }
+  };
+</script>
+
+</body>
+</html>

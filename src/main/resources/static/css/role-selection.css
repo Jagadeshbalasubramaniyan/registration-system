@@ -1,0 +1,68 @@
+/* Base body layout */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8d9b6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+/* Style for forms if used */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Input fields */
+input {
+    padding: 10px;
+    width: 250px;
+    font-size: 16px;
+    border: 2px solid #000;
+    border-radius: 6px;
+}
+
+/* Common button styling */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    background-color: #e4c6a1;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #d2b48c;
+}
+
+/* Container for grouped buttons */
+#toggleButtons {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Wrapper container */
+.outer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Page header */
+h1 {
+    margin-bottom: 10px;
+}
+
+/* Margin for buttons inside main UI links */
+#mainui a button {
+    margin: 5px;
+}

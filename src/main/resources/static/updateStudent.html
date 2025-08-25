@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Update Student</title>
+  <link rel="stylesheet" href="css/update.css" />
+</head>
+<body>
+
+  <div class="update-container">
+    <h2>Update Student Details</h2>
+    <form id="updateForm">
+      <input type="number" id="id" placeholder="Student ID" required />
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="mailId" placeholder="Email Address" required />
+      <input type="text" id="courseName" placeholder="Course Name" required />
+      <button type="submit">Update</button>
+    </form>
+  </div>
+
+  <script>
+    // Handles update form submission
+    document.getElementById("updateForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const student = {
+        id: document.getElementById("id").value,
+        name: document.getElementById("name").value,
+        mailId: document.getElementById("mailId").value,
+        courseName: document.getElementById("courseName").value
+      };
+
+      fetch("http://localhost:8080/student/update", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(student)
+      })
+      .then(response => response.text())
+      .then(data => alert(data))
+      .catch(error => console.error("Update error:", error));
+    });
+  </script>
+
+</body>
+</html>

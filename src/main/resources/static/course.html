@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/course.css" />
+</head>
+<body>
+
+  <div class="outer">
+    <div class="inner">
+      <h1>Welcome to My Learning Page</h1>
+      <h2>Course Registration</h2>
+
+      <!-- ✅ Navigation Buttons -->
+      <a href="register.html">
+        <button>Course Registration</button>
+      </a>
+
+      <a href="courseavailable.html">
+        <button>Course Available</button>
+      </a>
+
+      <a href="feedbacks.html">
+        <button>feedback</button>
+      </a>
+
+      <h3>"The expert in anything was once a beginner."</h3>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+  <script >// Logout function clears session and redirects
+  function logout() {
+	  localStorage.removeItem("loggedIn");
+	  localStorage.removeItem("role");
+	  location.href = "index.html";
+	}</script>
+
+</body>
+</html>

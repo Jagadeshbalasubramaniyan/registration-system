@@ -1,0 +1,59 @@
+/* 🌐 Global Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 🧱 Outer wrapper */
+.outer {
+  text-align: center;
+}
+
+/* 🧩 Inner container */
+.inner {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 🖋 Headings */
+.inner h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.inner h2 {
+  margin-top: 0;
+  color: #666;
+}
+
+/* ✨ Button Styling */
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+/* 🧠 Motivational quote */
+.inner h3 {
+  margin-top: 20px;
+  font-style: italic;
+  color: #555;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Student</title>
+  <link rel="stylesheet" href="css/delete.css" />
+</head>
+<body>
+
+  <h2>Delete Student</h2>
+  <form id="deleteForm">
+    <input type="number" id="studentId" placeholder="Enter Student ID to Delete" required />
+    <button type="submit">Delete</button>
+  </form>
+
+  <script>
+    document.getElementById("deleteForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const id = document.getElementById("studentId").value;
+
+      fetch(`http://localhost:8080/student/delete?id=${id}`, {
+        method: "DELETE"
+      })
+      .then(response => response.text())
+      .then(data => alert(data))
+      .catch(error => console.error("Delete error:", error));
+    });
+  </script>
+
+</body>
+</html>

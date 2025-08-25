@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register a Course</title>
+  <link rel="stylesheet" href="css/reg.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Register a Course</h1>
+    <form action="http://localhost:8080/student/register" method="post">
+
+      <label for="name">Enter your Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="id">Enter your ID</label>
+      <input type="number" id="id" name="id" required />
+
+      <label for="courseName">Select your Course</label>
+      <select id="courseName" name="courseName" required>
+        <option value="">--Select Course--</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="SQL">SQL</option>
+      </select>
+
+      <label for="mailId">Enter your Mail ID</label>
+      <input type="email" id="mailId" name="mailId" required />
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+
+  <!-- 🔐 Login Form -->
+  <form id="loginForm" style="display: block;">
+    <input type="text" id="username" placeholder="Username" required />
+    <input type="password" id="password" placeholder="Password" required />
+    <button type="submit">Login</button>
+  </form>
+
+  <!-- 🆕 Signup Form -->
+  <form id="signupForm" style="display: none;">
+    <input type="text" id="newUsername" placeholder="New Username" required />
+    <input type="password" id="newPassword" placeholder="New Password" required />
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <!-- 🔁 Toggle Buttons -->
+  <div id="toggleButtons" style="text-align: center; margin-top: 10px; display: none;">
+    <button onclick="showSignup()">New user? Sign Up</button>
+    <button onclick="showLogin()">Already registered? Login</button>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
